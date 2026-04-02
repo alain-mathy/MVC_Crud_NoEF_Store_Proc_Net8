@@ -18,4 +18,4 @@ A .NET 8 MVC application performing CRUD operations using **stored procedures** 
 ## Running the Project
 Configure the connection string and run:
 
-    dotnet run# MVC_Crud_NoEF_Store_Proc_Net8
+    dotnet run
